@@ -85,7 +85,38 @@
 
 * **Success Response:**
 
-  * **Code:** 200 OK <br />
+  * **Code:** 201 CREATED <br />
+    **Content:** `{ id : 12 }`
+ 
+* **Error Response:**
+
+  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
+    **Content:** `null`
+
+**Update user**
+----
+  Update existing user
+* **URL**
+
+  `/users/{id}`
+
+* **Method:**
+  
+  `PUT`
+  
+*  **URL Params**
+ 
+   `id=[UUID]`
+
+* **Data Params**
+
+   **Required:**
+ 
+   `user=[object]`
+
+* **Success Response:**
+
+  * **Code:** 201 CREATED <br />
     **Content:** `{ id : 12 }`
  
 * **Error Response:**
