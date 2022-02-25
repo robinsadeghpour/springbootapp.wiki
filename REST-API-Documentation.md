@@ -131,7 +131,7 @@
 
 **Delete user**
 ----
-  Update existing user
+  Delete a specific existing user by id
 * **URL**
 
   `/users/{id}`
@@ -141,10 +141,29 @@
   `DELETE`
   
 *  **URL Params**
- 
-   **Required:**
 
    `id=[UUID]`
+
+* **Success Response:**
+
+  * **Code:** 204 NO_CONTENT<br />
+    **Content:** `null`
+ 
+* **Error Response:**
+
+  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
+    **Content:** `null`
+
+**Delete all users**
+----
+  Delete a specific existing user by id
+* **URL**
+
+  `/users`
+
+* **Method:**
+  
+  `DELETE`
 
 * **Success Response:**
 
