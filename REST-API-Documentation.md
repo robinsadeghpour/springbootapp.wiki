@@ -156,7 +156,7 @@
 
 **Delete all users**
 ----
-  Delete a specific existing user by id
+  Delete all users
 * **URL**
 
   `/users`
