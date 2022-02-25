@@ -1,10 +1,10 @@
-**Title**
+**Get all Users**
 ----
-  <_Additional information about your API call. Try to use verbs that match both request type (fetching vs modifying) and plurality (one vs multiple)._>
+  Returns information of all ussers
 
 * **URL**
 
-  <_The URL Structure (path only, no root url)_>
+  <_/users)_>
 
 * **Method:**
   
