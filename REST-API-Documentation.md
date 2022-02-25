@@ -4,7 +4,7 @@
 
 * **URL**
 
-  <_/users_>
+  _/users_
 
 * **Method:**
   
