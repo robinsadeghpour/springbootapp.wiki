@@ -128,3 +128,30 @@
 
   * **Code:** 500 INTERNAL_SERVER_ERROR<br />
     **Content:** `null`
+
+**Delete user**
+----
+  Update existing user
+* **URL**
+
+  `/users/{id}`
+
+* **Method:**
+  
+  `DELETE`
+  
+*  **URL Params**
+ 
+   **Required:**
+
+   `id=[UUID]`
+
+* **Success Response:**
+
+  * **Code:** 204 NO_CONTENT<br />
+    **Content:** `null`
+ 
+* **Error Response:**
+
+  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
+    **Content:** `null`
