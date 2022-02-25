@@ -1,6 +1,6 @@
-**Get all Users**
+**Get all users**
 ----
-  Returns information of all ussers
+  Returns information of all users or of all users by with a specific name
 
 * **URL**
 
@@ -11,26 +11,81 @@
   `GET`
 
   `GET` | `POST` | `DELETE` | `PUT`
-  
-*  **URL Params**
-
-   <_If URL params exist, specify them in accordance with name mentioned in URL section. Separate into optional and required. Document data constraints._> 
-
-   **Required:**
- 
-   `id=[integer]`
-
-   **Optional:**
- 
-   `photo_id=[alphanumeric]`
 
 * **Data Params**
 
-  <_If making a post request, what should the body payload look like? URL Params rules apply here too._>
+   **Optional:**
+ 
+   `name=[string]`
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** 200 OK <br />
+    **Content:** `{ id : 12 }`
+ 
+* **Error Response:**
+
+  * **Code:** 204 NO_CONTENT<br />
+    **Content:** `null`
+
+  OR
+
+  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
+    **Content:** `null`
+
+**Get user by id**
+----
+  Returns information of a specific user
+
+* **URL**
+
+  `/users/{id}`
+
+* **Method:**
+  
+  `GET`
+
+  `GET` | `POST` | `DELETE` | `PUT`
+  
+*  **URL Params**
+ 
+   `id=[UUID]`
+
+* **Success Response:**
+
+  * **Code:** 200 OK <br />
+    **Content:** `{ id : 12 }`
+ 
+* **Error Response:**
+
+  * **Code:** 204 NO_CONTENT<br />
+    **Content:** `null`
+
+  OR
+
+  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
+    **Content:** `null`
+
+**Create user**
+----
+  Create new user
+* **URL**
+
+  `/users`
+
+* **Method:**
+  
+  `POST`
+  
+* **Data Params**
+
+   **Required:**
+ 
+   `user=[object]`
+
+* **Success Response:**
+
+  * **Code:** 200 OK <br />
     **Content:** `{ id : 12 }`
  
 * **Error Response:**
