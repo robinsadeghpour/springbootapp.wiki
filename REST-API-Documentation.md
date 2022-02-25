@@ -10,8 +10,6 @@
   
   `GET`
 
-  `GET` | `POST` | `DELETE` | `PUT`
-
 * **Data Params**
 
    **Optional:**
@@ -21,7 +19,7 @@
 * **Success Response:**
 
   * **Code:** 200 OK <br />
-    **Content:** `{ id : 12 }`
+    **Content:** `{ id : 'a651faac-965e-11ec-b909-0242ac120002', name : 'sadeghpour', vorname : 'robin', mail: 'test@mail.com'}`
  
 * **Error Response:**
 
@@ -44,17 +42,15 @@
 * **Method:**
   
   `GET`
-
-  `GET` | `POST` | `DELETE` | `PUT`
   
 *  **URL Params**
  
-   `id=[UUID]`
+   `id=[string]`
 
 * **Success Response:**
 
   * **Code:** 200 OK <br />
-    **Content:** `{ id : 12 }`
+    **Content:** `{ id : 'a651faac-965e-11ec-b909-0242ac120002', name : 'sadeghpour', vorname : 'robin', mail: 'test@mail.com'}`
  
 * **Error Response:**
 
@@ -85,8 +81,39 @@
 
 * **Success Response:**
 
-  * **Code:** 200 OK <br />
-    **Content:** `{ id : 12 }`
+  * **Code:** 201 CREATED <br />
+    **Content:** `{ id : 'a651faac-965e-11ec-b909-0242ac120002', name : 'sadeghpour', vorname : 'robin', mail: 'test@mail.com'}`
+ 
+* **Error Response:**
+
+  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
+    **Content:** `null`
+
+**Update user**
+----
+  Update existing user
+* **URL**
+
+  `/users/{id}`
+
+* **Method:**
+  
+  `PUT`
+  
+*  **URL Params**
+ 
+   `id=[string]`
+
+* **Data Params**
+
+   **Required:**
+ 
+   `user=[object]`
+
+* **Success Response:**
+
+  * **Code:** 201 CREATED <br />
+    **Content:** `{ id : 'a651faac-965e-11ec-b909-0242ac120002', name : 'sadeghpour', vorname : 'robin', mail: 'test@mail.com'}`
  
 * **Error Response:**
 
@@ -94,6 +121,52 @@
     **Content:** `null`
 
   OR
+
+  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
+    **Content:** `null`
+
+**Delete user**
+----
+  Delete a specific existing user by id
+* **URL**
+
+  `/users/{id}`
+
+* **Method:**
+  
+  `DELETE`
+  
+*  **URL Params**
+
+   `id=[string]`
+
+* **Success Response:**
+
+  * **Code:** 204 NO_CONTENT<br />
+    **Content:** `null`
+ 
+* **Error Response:**
+
+  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
+    **Content:** `null`
+
+**Delete all users**
+----
+  Delete all users
+* **URL**
+
+  `/users`
+
+* **Method:**
+  
+  `DELETE`
+
+* **Success Response:**
+
+  * **Code:** 204 NO_CONTENT<br />
+    **Content:** `null`
+ 
+* **Error Response:**
 
   * **Code:** 500 INTERNAL_SERVER_ERROR<br />
     **Content:** `null`
