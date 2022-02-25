@@ -85,38 +85,7 @@
 
 * **Success Response:**
 
-  * **Code:** 201 CREATED <br />
-    **Content:** `{ id : 12 }`
- 
-* **Error Response:**
-
-  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
-    **Content:** `null`
-
-**Update user**
-----
-  Update existing user
-* **URL**
-
-  `/users/{id}`
-
-* **Method:**
-  
-  `PUT`
-  
-*  **URL Params**
- 
-   `id=[UUID]`
-
-* **Data Params**
-
-   **Required:**
- 
-   `user=[object]`
-
-* **Success Response:**
-
-  * **Code:** 201 CREATED <br />
+  * **Code:** 200 OK <br />
     **Content:** `{ id : 12 }`
  
 * **Error Response:**
@@ -125,52 +94,6 @@
     **Content:** `null`
 
   OR
-
-  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
-    **Content:** `null`
-
-**Delete user**
-----
-  Delete a specific existing user by id
-* **URL**
-
-  `/users/{id}`
-
-* **Method:**
-  
-  `DELETE`
-  
-*  **URL Params**
-
-   `id=[UUID]`
-
-* **Success Response:**
-
-  * **Code:** 204 NO_CONTENT<br />
-    **Content:** `null`
- 
-* **Error Response:**
-
-  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
-    **Content:** `null`
-
-**Delete all users**
-----
-  Delete all users
-* **URL**
-
-  `/users`
-
-* **Method:**
-  
-  `DELETE`
-
-* **Success Response:**
-
-  * **Code:** 204 NO_CONTENT<br />
-    **Content:** `null`
- 
-* **Error Response:**
 
   * **Code:** 500 INTERNAL_SERVER_ERROR<br />
     **Content:** `null`
