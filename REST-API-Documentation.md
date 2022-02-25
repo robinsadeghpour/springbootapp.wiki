@@ -4,7 +4,7 @@
 
 * **URL**
 
-  `/users`
+  `/api/users`
 
 * **Method:**
   
@@ -37,7 +37,7 @@
 
 * **URL**
 
-  `/users/{id}`
+  `/api/users/{id}`
 
 * **Method:**
   
@@ -67,7 +67,7 @@
   Create new user
 * **URL**
 
-  `/users`
+  `/api/users`
 
 * **Method:**
   
@@ -94,7 +94,7 @@
   Update existing user
 * **URL**
 
-  `/users/{id}`
+  `/api/users/{id}`
 
 * **Method:**
   
@@ -130,7 +130,7 @@
   Delete a specific existing user by id
 * **URL**
 
-  `/users/{id}`
+  `/api/users/{id}`
 
 * **Method:**
   
@@ -155,7 +155,7 @@
   Delete all users
 * **URL**
 
-  `/users`
+  `/api/users`
 
 * **Method:**
   
