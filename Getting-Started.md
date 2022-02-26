@@ -6,7 +6,7 @@
 ### Clone repo and install dependencies
 ```sh
 $ git clone https://github.com/robinsadeghpour/springbootapp.git
-$ cd pringbootapp
+$ cd springbootapp
 $ mvn clean install
 ```
 
