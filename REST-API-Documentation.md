@@ -1,6 +1,6 @@
 **Get all users**
 ----
-  Returns information of all users or of all users by with a specific name
+  Returns information of all users or of all users with a specific name
 
 * **URL**
 
@@ -23,7 +23,7 @@
  
 * **Error Response:**
 
-  * **Code:** 204 NO_CONTENT<br />
+  * **Code:** 404 NOT_FOUND<br />
     **Content:** `null`
 
   OR
@@ -86,7 +86,7 @@
  
 * **Error Response:**
 
-  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
+  * **Code:** 400 BAD_REQUEST<br />
     **Content:** `null`
 
 **Update user**
@@ -122,7 +122,7 @@
 
   OR
 
-  * **Code:** 500 INTERNAL_SERVER_ERROR<br />
+  * **Code:** 400 BAD_REQUEST<br />
     **Content:** `null`
 
 **Delete user**
