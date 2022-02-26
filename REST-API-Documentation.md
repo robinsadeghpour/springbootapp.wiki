@@ -117,7 +117,7 @@
  
 * **Error Response:**
 
-  * **Code:** 204 NO_CONTENT<br />
+  * **Code:** 404 NOT_FOUND<br />
     **Content:** `null`
 
   OR
